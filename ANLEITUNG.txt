@@ -1,0 +1,6 @@
+1. ZIP entpacken.
+2. Alle Dateien im selben Ordner auf GitHub Pages oder einem anderen HTTPS-Webhost bereitstellen.
+3. Die HTTPS-Adresse in Safari auf dem iPhone oeffnen.
+4. Teilen > Zum Home-Bildschirm > Hinzufuegen.
+5. Trainingshistorie bei Bedarf aus der bisherigen App exportieren und in die neue App importieren.
+Hinweis: Lokal gespeicherte Einstellungen und Historie werden nicht automatisch zwischen Dateiansicht, Safari und Home-Bildschirm-App synchronisiert.
